@@ -1,0 +1,41 @@
+[DEFAULT]
+# Ngưỡng khối lượng để xác định IFVG (so với trung bình)
+volume_threshold=1.5
+# Ngưỡng kích thước tối thiểu của FVG (tỷ lệ giá)
+gap_size_threshold=0.001
+# Ngưỡng kích thước tối thiểu cho True Gap
+true_gap_threshold=0.02
+# Chu kỳ tính ATR đo độ biến động
+atr_period=14
+# Chu kỳ tính RSI đánh giá sức mạnh xu hướng
+rsi_period=14
+# Chu kỳ EMA nhanh cho MACD
+macd_fast=12
+# Chu kỳ EMA chậm cho MACD
+macd_slow=26
+# Chu kỳ EMA tín hiệu cho MACD
+macd_signal=9
+# Số nến nhìn lại cho Volume Profile/Fibonacci
+lookback=20
+# Độ lệch tối đa cho mức Fibonacci
+fib_tolerance=0.005
+# Số bin tối thiểu cho Volume Profile
+num_bins=50
+# Tỷ lệ khối lượng cho Value Area
+value_area_percentage=0.7
+# Chu kỳ tính ADX lọc thị trường sideways
+adx_period=14
+# Ngưỡng ADX xác định xu hướng (>20 là có xu hướng)
+adx_threshold=20.0
+# Xác suất tối thiểu cho mô hình nến (%)
+prob_threshold=65.0
+# Tỷ lệ thân nến tối thiểu cho Engulfing/Kicker
+min_body_percentage=1.2
+# Tỷ lệ thân nến so với biên độ cho nến hợp lệ
+min_body_to_range=0.15
+# Ngưỡng tỷ lệ thân nến xác định Doji
+doji_threshold=0.12
+# Ngưỡng tỷ lệ thân nến xác định Hammer/Shooting Star
+hammer_threshold=0.3
+# Tỷ lệ bóng nến tối thiểu cho Hammer/Shooting Star
+shadow_ratio=2.0
